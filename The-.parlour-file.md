@@ -56,3 +56,20 @@ plugins:
     foo: 2
     bar: 4
 ```
+
+# Complete Example
+This is an example of a complete `.parlour` file, which uses the `Sord::ParlourPlugin` plugin from the `sord` gem, with some configuration.
+
+```ruby
+output_file: rbi/project.rbi
+
+style:
+  break_params: 0 # break all signatures onto their own lines
+
+requires:
+  - sord
+
+plugins:
+  Sord::ParlourPlugin:
+    replace_unresolved_with_untyped: yes
+```
