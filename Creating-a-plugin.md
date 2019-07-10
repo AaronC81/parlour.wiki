@@ -33,7 +33,7 @@ end
 ## Usage
 Suppose the code above was saved into a file called `plugin.rb`. We could configure this plugin in our `.parlour` file like so:
 
-```yard
+```yaml
 output_file: out.rbi
 
 relative_requires:
@@ -61,7 +61,7 @@ end
 
 Let's see what happens if we adjust our `plugins` key to add some configuration to the plugin:
 
-```
+```yaml
 plugins:
   MyGem::Plugin:
     quantity: 1
