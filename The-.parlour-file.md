@@ -60,7 +60,7 @@ plugins:
 # Complete Example
 This is an example of a complete `.parlour` file, which uses the `Sord::ParlourPlugin` plugin from the `sord` gem, with some configuration.
 
-```ruby
+```yaml
 output_file: rbi/project.rbi
 
 style:
