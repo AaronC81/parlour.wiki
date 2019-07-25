@@ -18,7 +18,11 @@ foo = root.create_module(name: 'Foo')
 foo.create_method(name: 'bar')
 ```
 
-_(NB: most `add` methods were removed in 0.5.0 and replaced with corresponding `create` methods.)_
+The first and only positional argument is the name of the object, while all other arguments are keyword arguments.
+
+> Note: before 0.6.0, the name of the object was also a keyword argument, `name:`.
+
+> Note: most `add` methods were removed in 0.5.0 and replaced with corresponding `create` methods.
 
 These are the `create` methods for each namespace. Click on any of these to see their documentation:
 
