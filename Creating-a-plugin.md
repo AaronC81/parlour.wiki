@@ -21,9 +21,9 @@ module MyGem
     end
 
     def generate(root)
-      foo = root.create_module(name: 'Foo')
+      foo = root.create_module('Foo')
       @quantity.times do |i|
-        foo.create_method(name: "method#{i + 1}")   
+        foo.create_method("method#{i + 1}")   
       end
     end
   end
