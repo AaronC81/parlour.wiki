@@ -8,14 +8,14 @@ The methods listed below are the methods which you should use to create new RBI 
 All of the `create` methods all optionally take a block which the new RBI object instance is yielded to. This means that there are two styles for creating nested RBI object structures, and you can use whichever you prefer:
 
 ```ruby
-root.create_module(name: 'Foo') do |foo|
-  foo.create_method(name: 'bar')
+root.create_module('Foo') do |foo|
+  foo.create_method('bar')
 end
 
 # or, equivalently...
 
-foo = root.create_module(name: 'Foo')
-foo.create_method(name: 'bar')
+foo = root.create_module('Foo')
+foo.create_method('bar')
 ```
 
 The first and only positional argument is the name of the object, while all other arguments are keyword arguments.
@@ -46,7 +46,7 @@ The following methods are available for using comments:
 It is important to understand that `add_comment` adds a comment directly to that object, meaning that it will appear above the definition in the RBI, no matter where `add_comment` was called.
 
 ```ruby
-root.create_module(name: 'Foo') do |foo|
+root.create_module('Foo') do |foo|
   foo.add_comment('This is a comment.')
   foo.create_method(name: 'bar')
 end
@@ -65,9 +65,9 @@ end
 If the intention was to add the comment to the method `bar` instead, then you can either use `add_comment_to_next_child`, or call `add_comment` on the method instead.
 
 ```ruby
-root.create_module(name: 'Foo') do |foo|
+root.create_module('Foo') do |foo|
   foo.add_comment_to_next_child('This is a comment on bar.')
-  foo.create_method(name: 'bar') do |bar|
+  foo.create_method('bar') do |bar|
     foo.add_comment('This is another comment on bar.')
   end
 end
