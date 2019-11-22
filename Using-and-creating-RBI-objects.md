@@ -28,11 +28,13 @@ These are the `create` methods for each namespace. Click on any of these to see 
 
   - [`create_method`](https://aaronc81.github.io/parlour/Parlour/RbiGenerator/Namespace#create_method-instance_method)
   - [`create_class`](https://aaronc81.github.io/parlour/Parlour/RbiGenerator/Namespace#create_class-instance_method)
+  - [`create_enum_class`](https://aaronc81.github.io/parlour/Parlour/RbiGenerator/Namespace#create_enum_class-instance_method)
   - [`create_module`](https://aaronc81.github.io/parlour/Parlour/RbiGenerator/Namespace#create_module-instance_method)
   - [`create_attribute`](https://aaronc81.github.io/parlour/Parlour/RbiGenerator/Namespace#create_attribute-instance_method)
     - [`create_attr_reader`](https://aaronc81.github.io/parlour/Parlour/RbiGenerator/Namespace#create_attr_reader-instance_method)
     - [`create_attr_writer`](https://aaronc81.github.io/parlour/Parlour/RbiGenerator/Namespace#create_attr_writer-instance_method)
     - [`create_attr_accessor`](https://aaronc81.github.io/parlour/Parlour/RbiGenerator/Namespace#create_attr_accessor-instance_method)
+  - [`create_type_alias`](https://aaronc81.github.io/parlour/Parlour/RbiGenerator/Namespace#create_type_alias-instance_method)
   - [`create_constant`](https://aaronc81.github.io/parlour/Parlour/RbiGenerator/Namespace#create_constant-instance_method)
   - [`create_include`](https://aaronc81.github.io/parlour/Parlour/RbiGenerator/Namespace#create_include-instance_method)
   - [`create_extend`](https://aaronc81.github.io/parlour/Parlour/RbiGenerator/Namespace#create_extend-instance_method)
