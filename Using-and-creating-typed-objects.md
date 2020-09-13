@@ -51,6 +51,7 @@ These are the `create` methods for each namespace. Click on any of these to see 
   - [`create_method`](https://aaronc81.github.io/parlour/Parlour/RbsGenerator/Namespace#create_method-instance_method)
   - [`create_class`](https://aaronc81.github.io/parlour/Parlour/RbsGenerator/Namespace#create_class-instance_method)
   - [`create_module`](https://aaronc81.github.io/parlour/Parlour/RbsGenerator/Namespace#create_module-instance_method)
+  - [`create_interface`](https://aaronc81.github.io/parlour/Parlour/RbsGenerator/Namespace#create_interface-instance_method)
   - [`create_attribute`](https://aaronc81.github.io/parlour/Parlour/RbsGenerator/Namespace#create_attribute-instance_method)
     - [`create_attr_reader`](https://aaronc81.github.io/parlour/Parlour/RbsGenerator/Namespace#create_attr_reader-instance_method)
     - [`create_attr_writer`](https://aaronc81.github.io/parlour/Parlour/RbsGenerator/Namespace#create_attr_writer-instance_method)
