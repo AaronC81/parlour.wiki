@@ -57,6 +57,18 @@ plugins:
     bar: 4
 ```
 
+## `parser`
+Whether to use Parlour's parser to load type signatures from the current project before running plugins. By default, the parser runs, but set to `false` to prevent this. This key can accept children to control the behaviour of the parser and loader:
+
+### `root`
+The root of the Sorbet project to begin loading from, default `.`.
+
+### `included_paths`
+A list of paths to include while loading; all other files in the project will be ignored. (This acts as a filter on the set of Ruby files already detected by Sorbet, so you cannot e.g. include a file from outside of this project directory.)
+
+### `excluded_paths`
+A list of paths to exclude while loading; all other files in the project will be loaded.
+
 # Complete Example
 This is an example of a complete `.parlour` file, which uses the `Sord::ParlourPlugin` plugin from the `sord` gem, with some configuration.
 
